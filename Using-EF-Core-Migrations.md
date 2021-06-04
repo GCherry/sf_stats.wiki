@@ -8,3 +8,11 @@
 6. Open the package manager console and change the default project to `sf_stats.DataAccess.MSSql`
 7. Run `Add-Migration` (you can pass in a name after the command or pass nothing and you'll be prompted to enter a name). This will add a new migration class to the `Migrations` folder of the `sf_stats.DataAccess.MSSql` project.
 8. Run `Update-Database` to add the update the database based on the created migration file
+
+
+## Updating the Database to a specific Migration
+1. `Update-Database -Migration: <full name of migration>`
+
+
+## Removing a Migration
+1. Run `Remove-Migration` this will remove the most recent migration available
