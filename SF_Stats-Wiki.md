@@ -1,4 +1,4 @@
-## How to add entities using EF migrations
+## Adding Entities Using EF Migrations
 
 1. Add the new entity (ex Object) as a public class to the `sf_stats.Domain.Entities` namespace
 2. Create the parallel Dto in the `sf_stats.Domain.Dtos` namespace (ex ObjectDto)
